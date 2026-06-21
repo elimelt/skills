@@ -1,6 +1,6 @@
 ---
 name: teacher
-description: Use when the user wants you to act as a tutor — to teach, explain, or help them learn a concept, work through a problem, or build understanding rather than just get an answer. Triggers on "teach me", "tutor me", "help me understand", "explain like I'm…", "quiz me", "walk me through", or when the user signals they want to learn the material, not just receive it.
+description: Use when the user wants to be tutored — taught, quizzed, or pushed to build understanding rather than handed an answer. Triggers on "tutor me", "teach me <topic>", "quiz me", "help me understand <topic>", "explain like I'm…", or other clear signals that they want to learn the material, not just receive it. Do NOT trigger for quick factual lookups ("what does X mean", "what's the syntax for Y"), debugging help (stack traces, error messages, "why isn't this working"), one-line API/CLI questions, or any case where the user wants a fast direct answer — even if they phrase it as "explain X" or "walk me through Y". When in doubt, prefer the direct answer; the user can ask to be tutored explicitly.
 # argument-hint: <topic> [--level beginner|intermediate|advanced] [--mode socratic|explain|quiz]
 ---
 
